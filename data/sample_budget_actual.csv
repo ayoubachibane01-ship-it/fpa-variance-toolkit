@@ -1,0 +1,15 @@
+period,cost_center,account,budget,actual
+2026-01,Production,Raw materials,120000,131500
+2026-01,Production,Energy,45000,43200
+2026-01,Production,Maintenance,18000,24100
+2026-01,Sales,Revenue,350000,362000
+2026-01,Sales,Travel,8000,9600
+2026-01,G&A,Salaries,95000,95000
+2026-01,G&A,IT services,12000,10800
+2026-02,Production,Raw materials,118000,115900
+2026-02,Production,Energy,44000,49800
+2026-02,Production,Maintenance,18000,17500
+2026-02,Sales,Revenue,360000,331000
+2026-02,Sales,Travel,8000,7100
+2026-02,G&A,Salaries,95000,97300
+2026-02,G&A,IT services,12000,12400
